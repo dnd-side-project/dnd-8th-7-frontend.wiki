@@ -16,12 +16,12 @@ chore : 빌드 업무 수정, 패키지 매니저 수정
 
 
 # Branch Convention
-main : 릴리즈 브랜치
+main : 릴리즈 브랜치 <br/>
 dev : 개발 브랜치(main 전 배포를 나가도 되는 문제 없는 브랜치)
-  - #{issue_num} : 이슈 브랜치
-    ```
-    #{issue_num}
-    ```
+- {type}/#{issue_num} : 이슈 브랜치
+```
+{type}/#{issue_num}
+ ```
 
 # PR Rules
 1. 이슈 브랜치에서 작업 후 dev로 PR 요청
